@@ -117,11 +117,6 @@ terraform destroy
 - ✅ WAF protection against OWASP Top 10
 - ✅ Audit logging (VPC Flow Logs)
 
-## 📈 Evidence of Success
-- [Insert screenshot of successful `terraform apply`]
-- [Insert screenshot of AWS VPC Resource Map]
-- [Insert screenshot of website loading via ALB DNS name]
-- [Insert screenshot of CloudWatch dashboard]
 
 ## 🎯 Key Learnings
 1. **Multi-AZ NAT Gateways**: Initially deployed a single NAT Gateway, but realized this created a single point of failure. Refactored to use one NAT Gateway per AZ with separate route tables.
@@ -142,4 +137,4 @@ terraform destroy
 This project is for educational and portfolio purposes.
 
 ## 👤 Author
-[Your Name] - [LinkedIn Profile] - [Email]
+[Andrew Leshan] -- [leshanandrew76@gmail.com]
