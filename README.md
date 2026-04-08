@@ -117,6 +117,9 @@ terraform destroy
 - ✅ WAF protection against OWASP Top 10
 - ✅ Audit logging (VPC Flow Logs)
 
+## Architecture
+![HA E-commerce Infrastructure Architecture](./ha-ecommerce-infrastructure-architecture.svg)
+
 
 ## 🎯 Key Learnings
 1. **Multi-AZ NAT Gateways**: Initially deployed a single NAT Gateway, but realized this created a single point of failure. Refactored to use one NAT Gateway per AZ with separate route tables.
